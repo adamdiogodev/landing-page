@@ -322,17 +322,6 @@ export default function App() {
                 Our Services
               </button>
             </div>
-            
-            <div className="mt-12 flex items-center gap-4">
-              <div className="flex -space-x-3">
-                {[1, 2, 3, 4].map(i => (
-                  <img key={i} src={`https://picsum.photos/seed/${i + 10}/100/100`} className="w-10 h-10 rounded-full border-2 border-gray-950" alt="Client" />
-                ))}
-              </div>
-              <p className="text-sm text-gray-400 font-medium">
-                <span className="text-white font-bold">500+</span> companies trust Talently
-              </p>
-            </div>
           </motion.div>
 
           <motion.div
@@ -546,20 +535,6 @@ export default function App() {
             ))}
           </motion.div>
 
-          <motion.div 
-            className="mt-20 flex justify-center"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeInUp}
-          >
-            <button 
-              onClick={() => scrollTo('process')}
-              className="flex items-center gap-3 font-bold text-gray-400 hover:text-indigo-400 transition-all group"
-            >
-              Learn more about our unique approach <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </button>
-          </motion.div>
         </div>
       </section>
 
